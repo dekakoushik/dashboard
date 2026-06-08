@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$*
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/config.toml
+
+# OS Files
+.DS_Store
+Thumbs.db
